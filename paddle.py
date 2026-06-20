@@ -9,4 +9,3 @@ class Paddle(Turtle):
         self.shapesize(stretch_wid=20, stretch_len=100)
 
     def paddleshape(self):
-
